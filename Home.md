@@ -1,4 +1,4 @@
-SealedNotes - программа для создания и хранения заметок и записей пользователя в зашифрованном виде на КПК или смартфоне. [Read more](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/sealed-notes.html)
+SealedNotes - application for creating and keeping secured your text notes on Windows Mobile. I created it just for learning purposes: I learned Cryptography namespace of .NET and also how to build applications for smartphones.
 
 ![1](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/SealedNotes1.jpg)
 
